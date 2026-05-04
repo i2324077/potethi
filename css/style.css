@@ -1,0 +1,596 @@
+@charset "UTF~8";
+@import url('https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root {
+    --main-color: #fff;
+    --secondary-color: rgb(255, 0, 0);
+
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: var(--main-color);
+}
+
+header {
+    position: sticky;
+    padding: 2% 5%;
+    top: 0;
+}
+
+h1 {
+    font-size: 7rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+    h1 {
+        font-size:1.5rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+.header-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: first baseline;
+}
+
+
+.header-container ul {
+    display: flex;
+    gap: 32px;
+}
+
+.header-container a {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: rgb(255, 0, 0);
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+    .header-container a {
+        font-size: 0.7rem;
+        font-weight: bold;
+        color: rgb(255, 0, 0);
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+/* .wrapper{
+    padding: 5%;
+} */
+
+.top img {
+    width: 100%;
+}
+
+.top_coment-mein{
+    /* width:100%;
+    height:200%; */
+    padding: 20% 10% 20%;
+}
+
+h2 {
+    font-size: 6rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    margin: auto;
+
+}
+
+@media(max-width:960px){
+h2 {
+        font-size: 2.5rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        margin: auto;
+    
+    }
+}
+
+
+
+
+
+h3 {
+    font-size: 4rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+    h3 {
+        font-size: 2rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+.top_coment-mein b {
+    font-size: 6rem;
+
+    color: var(--secondary-color);
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+
+@media(max-width:960px){
+    .top_coment-mein b {
+        font-size: 2.5rem;
+    
+        color: var(--secondary-color);
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+.new{
+    padding: 5% 0%;
+}
+
+.shinsaku img {
+    width: 12%;
+}
+
+@media(max-width:960px){
+    .shinsaku img {
+        width: 25%;
+    }
+}
+
+.shinsakuOkashi img {
+    width: 35%;
+}
+
+@media(max-width:960px){
+.shinsakuOkashi img {
+    width: 50%;
+}
+}
+
+
+.b {
+    font-size: 4rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+    .b {
+        font-size: 2rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+.c {
+    font-size: 2.5rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+.c {
+    font-size: 1.5rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+}
+
+
+
+.shouhinwosagasu img {
+    width: 30%;
+}
+@media(max-width:960px){
+    .shouhinwosagasu img {
+        width: 40%;
+    }
+}
+
+.sagasu {
+    padding: 10% 22% 5%;
+}
+
+@media(max-width:960px){
+.sagasu {
+    padding: 10% 10% 5%;
+}
+}
+
+.sagasu-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10% 0% 5%;
+}
+
+
+/* 
+.sagasu-list-soro {
+    width: calc((100% - 60px)/4);
+} */
+
+/* .sagasu{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 5;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+} */
+
+
+
+.sagasu-list{
+    width: 100%;
+    display:flex;
+}
+
+.sagasu-list-soro{
+    width: 30%;
+}
+
+.sagasu-list-soro img{
+    width:100%; 
+}
+
+
+.nouka {
+    padding: 5% 20% 5%;
+}
+
+@media(max-width:960px){
+.nouka {
+    padding: 5% 10% 5%;
+}
+}
+
+.jagaimonouka img{
+    width: 30%;
+}
+
+@media(max-width:960px){
+    .jagaimonouka img{
+        width: 45%;
+    }
+}    
+
+.nouka1{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 10% 0% 5%;
+    align-items: center;
+}
+
+.box1{
+    width: 65%;
+}
+
+
+.ddd span{
+    font-size: 2rem;
+    margin-left: 10px;
+}
+
+@media(max-width:960px){
+.ddd span{
+    font-size: 0.5rem;
+    margin-left: 10px;
+}
+}
+
+.ddd{
+    font-size: 4rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+@media(max-width:960px){
+    .ddd{
+        font-size: 2rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+    }
+}
+
+
+.eee{
+    font-size: 3rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    margin-top: 5%;
+    margin-right: 30px;
+}
+
+@media(max-width:960px){
+    .eee{
+        font-size: 1rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        margin-top: 5%;
+        margin-right: 30px;
+    }
+}
+
+.box2{
+    width: 35%;
+}
+
+.box2 img{
+    width: 100%; 
+}
+
+
+.nouka2{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 10% 0% 5%;
+    align-items: center;
+}
+
+.box3{
+    width: 35%;
+}
+
+
+.d span{
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+
+.d{
+    font-size: 3rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+}
+
+.e{
+    font-size: 2rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    margin-top: 5%;
+    margin-right: 30px;
+}
+
+
+.box4{
+    width: 65%;
+    margin-left: 30px;
+}
+
+.box3 img{
+    width: 100%; 
+}
+
+.news{
+    padding: 5% 20% 5%;
+}
+
+.newss img{
+    width: 25%;
+}
+
+@media(max-width:960px){
+    .newss img{
+        width: 45%;
+    }
+}
+
+.newsbox{
+    display: flex;
+    width: 70%;
+    height: 40%;
+    overflow-x: scroll;
+}
+
+.newsbox div{
+
+    flex-shrink: 0;
+}
+
+.news1{
+    width: 25%;
+}
+.newsbox img{
+    width: 100%;
+}
+
+.toiawase{
+    padding: 15% 20%;
+}
+
+.toiawase img{
+    width: 30%;
+}
+
+
+/* モーダル */
+
+.modal-container {
+    display: grid;
+    justify-items: center;
+    /* align-content: start; */
+}
+
+/* モーダルを覆う背景 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* 開くボタンの装飾 */
+.modal-button {
+    width: 100%;
+    color: #fff;
+    text-align: center;
+}
+
+.modal-button:hover {
+    opacity: 0.2;
+}
+
+/* モーダルコンテンツ */
+.modal-content {
+    position: relative;
+    background-color: rgb(255, 0, 0);
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 60%;
+}
+
+/* 閉じるボタン */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: rgb(255, 255, 255);
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.close:hover,
+.close:focus {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* チェックボックスでモーダルの表示を制御 */
+#modal-toggle, #modal-toggle2,  #modal-toggle3, #modal-toggle4{
+    display: none;
+}
+
+#modal-toggle:checked+.modal {
+    display: block;
+}
+
+#modal-toggle2:checked+.modal {
+    display: block;
+}
+
+#modal-toggle3:checked+.modal {
+    display: block;
+}
+
+#modal-toggle4:checked+.modal {
+    display: block;
+}
+
+footer {
+    margin-bottom: 50px;
+}
+
+.f{
+    font-size: 3rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    color: #fff;
+}
+
+@media(max-width:960px){
+    .f{
+        font-size: 1.5rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        color: #fff;
+    }
+}
+
+.g{
+    color: #fff;
+}
+
+@media(max-width:960px){
+.otoiawase img{
+    width: 50%;
+}
+}
+
+.syousai1{
+display: flex;
+padding: 5% 5% 0%;
+justify-content: center;
+}
+
+.box11{
+   width: 55%;
+   background-color: #fff; 
+   height: 20%;
+   border-radius: 10px;
+   padding: 3%;
+}
+
+.box22{
+    margin-left: 3%;
+    width: 55%;
+    background-color: #fff; 
+    height: 20%;
+    border-radius: 10px;
+    padding: 3%;
+ }
+
+ .i{
+    font-size: 2rem;
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    color: rgb(174, 174, 174);
+}
+ 
+@media(max-width:960px){
+    .i{
+        font-size: 1rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        color: rgb(174, 174, 174);
+    }
+}    
+
+.box33{
+   
+    width: 100%;
+    background-color: #fff; 
+    height: 20%;
+    border-radius: 10px;
+    padding: 3%;
+ }
+
+ .syousai2{
+    display: flex;
+    justify-content: center;
+   
+    padding: 3% 5% 7%;
+    }
+
+    .q{
+        font-size: 2rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        color: rgb(255, 255, 255);
+    }
+
+    
+@media(max-width:960px){
+    .q{
+        font-size: 1rem;
+        font-family: 'M PLUS Rounded 1c', sans-serif;
+        color: rgb(255, 255, 255);
+    }
+}
+
+.okasi img{
+width: 30%;
+}
+
+
+@media(max-width:960px){
+    .okasi img{
+        width: 60%;
+        }
+    }        
